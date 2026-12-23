@@ -1,0 +1,23 @@
+spring:
+  datasource:
+    url: jdbc:oracle:thin:@localhost:1521/orcl
+    username: youssef
+    password: password12345
+  jpa:
+    hibernate:
+      #      ddl-auto: update
+      ddl-auto: create-drop
+    #      ddl-auto: none
+    #      ddl-auto: drop
+    #      ddl-auto: create
+    defer-datasource-initialization: true
+  sql:
+    init:
+      mode: always
+  application:
+    name: SMS
+jwt:
+  secret: yNcWGArQWpoh4lHACl/cbhnWdgCv9ML92Rq+SMnl3zc=
+  expiry: 18640000
+server:
+  port: 8081
